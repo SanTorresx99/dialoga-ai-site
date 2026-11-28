@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Política de Privacidade — Dialoga.ai</title>
+    <style>
+        body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif; background: #f8fafc; color: #0f172a; line-height: 1.7; }
+        header { background: #0f172a; color: #fff; padding: 18px 24px; }
+        .wrap { max-width: 820px; margin: 0 auto; padding: 0 20px; }
+        nav { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 12px; }
+        .brand { display: flex; align-items: center; gap: 10px; text-decoration: none; color: #fff; font-weight: 800; font-size: 18px; }
+        .brand img { width: 34px; height: 34px; border-radius: 8px; background: #fff; padding: 2px; object-fit: contain; }
+        .nav-links a { color: #cbd5e1; text-decoration: none; font-weight: 600; font-size: 14px; margin-left: 16px; }
+        .nav-links a:hover { color: #fff; }
+        article { background: #fff; border: 1px solid #e2e8f0; border-radius: 14px; padding: 32px; margin: 32px auto; box-shadow: 0 2px 10px rgba(15, 23, 42, 0.04); }
+        h1 { margin-top: 0; font-size: 26px; }
+        h2 { font-size: 18px; margin-top: 26px; color: #0369a1; }
+        p, li { font-size: 14.5px; color: #334155; }
+        .updated { font-size: 12px; color: #64748b; margin-bottom: 20px; }
+        .highlight { background: #eff6ff; border-left: 4px solid #0284c7; padding: 14px 16px; border-radius: 8px; margin: 16px 0; }
+        footer { text-align: center; padding: 20px; font-size: 13px; color: #64748b; }
+        footer a { color: #0284c7; text-decoration: none; font-weight: 600; margin: 0 8px; }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="wrap">
+            <nav>
+                <a class="brand" href="./">
+                    <img src="./logo.png" alt="Dialoga.ai" />
+                    <span>Dialoga.ai</span>
+                </a>
+                <div class="nav-links">
+                    <a href="./">Início</a>
+                    <a href="./privacidade.html">Política de Privacidade</a>
+                    <a href="./termos.html">Termos de Uso</a>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <main class="wrap">
+        <article>
+            <h1>Política de Privacidade — Dialoga.ai</h1>
+            <div class="updated">Última atualização: Novembro de 2026</div>
+
+            <p>
+                Esta Política de Privacidade descreve como o software <strong>Dialoga.ai</strong> coleta, utiliza, armazena e protege informações durante a operação local de atendimento ao cliente, gestão de agendas e integração opcional com a Conta Google e o Google Calendar.
+            </p>
+
+            <h2>1. Arquitetura Local e Propriedade dos Dados</h2>
+            <p>
+                O Dialoga.ai é instalado e executado localmente na estação de trabalho ou servidor interno da empresa/clínica contratante. Os registros de clientes, histórico de atendimento, agendamentos e configurações permanecem armazenados localmente em banco de dados SQLite sob controle exclusivo do administrador da instalação.
+            </p>
+
+            <h2>2. Integração com Google Calendar e Política de Dados de APIs do Google</h2>
+            <div class="highlight">
+                <strong>Uso Limitado (Google API Services User Data Policy):</strong><br />
+                O uso e a transferência de informações recebidas das APIs do Google pelo Dialoga.ai seguem integralmente a
+                <a href="https://developers.google.com/terms/api-services-user-data-policy" target="_blank" rel="noopener noreferrer">Política de Dados do Usuário dos Serviços de API do Google (Google API Services User Data Policy)</a>,
+                incluindo os requisitos de <strong>Uso Limitado (Limited Use)</strong>.
+            </div>
+            <p>Quando o administrador conecta voluntariamente uma Conta Google ao Dialoga.ai, solicitamos apenas os escopos estritamente necessários:</p>
+            <ul>
+                <li><strong>Perfil básico (e-mail e nome):</strong> exibido exclusivamente no painel administrativo local para identificar qual Conta Google está conectada.</li>
+                <li><strong>Google Calendar (agenda selecionada):</strong> utilizado exclusivamente para (a) consultar horários livres/ocupados em tempo real (incluindo compromissos sincronizados por ERPs externos) para evitar agendamentos duplicados, e (b) criar, remarcar ou cancelar eventos de agendamento solicitados pelos clientes ou pela recepção.</li>
+            </ul>
+
+            <h2>3. Proibição de Compartilhamento, Publicidade e Treinamento de IA</h2>
+            <ul>
+                <li>O Dialoga.ai <strong>não</strong> vende, aluga ou compartilha dados obtidos das APIs do Google com terceiros.</li>
+                <li>Os dados do Google Calendar <strong>não</strong> são utilizados para fins publicitários, marketing de terceiros ou treinamento de modelos generalizados de Inteligência Artificial/Machine Learning.</li>
+            </ul>
+
+            <h2>4. Armazenamento Seguro, Retenção e Revogação de Acesso</h2>
+            <p>
+                Os tokens OAuth 2.0 (<code>access_token</code> e <code>refresh_token</code>) são armazenados exclusivamente no ambiente local da instalação com criptografia autenticada <strong>AES-256-GCM</strong>.
+            </p>
+            <p>
+                O administrador pode revogar o acesso e apagar imediatamente os tokens locais a qualquer momento clicando em <strong>"Desconectar"</strong> na tela de Configurações do Dialoga.ai ou diretamente nas configurações de segurança da sua Conta Google em
+                <a href="https://myaccount.google.com/permissions" target="_blank" rel="noopener noreferrer">myaccount.google.com/permissions</a>.
+            </p>
+
+            <h2>5. Conformidade com a LGPD (Lei nº 13.709/2018)</h2>
+            <p>
+                Cada clínica ou empresa usuária atua como Controladora dos dados pessoais de seus próprios pacientes/clientes inseridos no sistema local, dispondo de recursos de auditoria, segregação de fichas internas e exclusão de registros diretamente no painel.
+            </p>
+
+            <h2>6. Contato</h2>
+            <p>
+                Para dúvidas sobre privacidade, segurança ou solicitação de suporte referente ao Dialoga.ai, entre em contato com o suporte oficial do projeto pelo canal informado ao administrador responsável pela implantação.
+            </p>
+        </article>
+    </main>
+
+    <footer>
+        <a href="./">Início</a> · <a href="./termos.html">Termos de Uso</a>
+    </footer>
+</body>
+</html>

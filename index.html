@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dialoga.ai — Atendimento WhatsApp, Agenda Inteligente e Google Calendar</title>
+    <meta name="description" content="Dialoga.ai é uma plataforma local de atendimento automatizado via WhatsApp, agendamento inteligente com IA e sincronização segura com Google Calendar." />
+    <style>
+        :root { --bg: #f8fafc; --card: #ffffff; --text: #0f172a; --muted: #475569; --primary: #0284c7; --accent: #059669; --border: #e2e8f0; }
+        * { box-sizing: border-box; }
+        body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif; background: var(--bg); color: var(--text); line-height: 1.6; }
+        header { background: #0f172a; color: #fff; padding: 18px 24px; }
+        .wrap { max-width: 920px; margin: 0 auto; padding: 0 20px; }
+        nav { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 12px; }
+        .brand { display: flex; align-items: center; gap: 12px; text-decoration: none; color: #fff; font-weight: 800; font-size: 18px; }
+        .brand img { width: 38px; height: 38px; border-radius: 10px; object-fit: contain; background: #fff; padding: 3px; }
+        .nav-links { display: flex; gap: 18px; font-size: 14px; }
+        .nav-links a { color: #cbd5e1; text-decoration: none; font-weight: 600; }
+        .nav-links a:hover { color: #fff; }
+        .hero { padding: 56px 0 36px; text-align: center; }
+        .badge { display: inline-block; background: #e0f2fe; color: #0369a1; font-size: 12px; font-weight: 700; padding: 5px 12px; border-radius: 999px; margin-bottom: 14px; }
+        h1 { font-size: 34px; line-height: 1.2; margin: 0 0 14px; }
+        .lead { max-width: 680px; margin: 0 auto 28px; color: var(--muted); font-size: 16px; }
+        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 18px; margin: 28px 0 44px; }
+        .card { background: var(--card); border: 1px solid var(--border); border-radius: 14px; padding: 22px; box-shadow: 0 2px 8px rgba(15, 23, 42, 0.04); }
+        .card h3 { margin: 0 0 8px; font-size: 16px; color: var(--text); }
+        .card p { margin: 0; font-size: 14px; color: var(--muted); }
+        .callout { background: #ecfdf5; border: 1px solid #a7f3d0; border-radius: 14px; padding: 22px; margin-bottom: 44px; }
+        .callout h2 { margin: 0 0 8px; font-size: 18px; color: #065f46; }
+        .callout p { margin: 0; font-size: 14px; color: #047857; }
+        footer { border-top: 1px solid var(--border); padding: 24px 0; font-size: 13px; color: var(--muted); text-align: center; }
+        footer a { color: var(--primary); text-decoration: none; font-weight: 600; margin: 0 10px; }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="wrap">
+            <nav>
+                <a class="brand" href="./">
+                    <img src="./logo.png" alt="Dialoga.ai" />
+                    <span>Dialoga.ai</span>
+                </a>
+                <div class="nav-links">
+                    <a href="./">Início</a>
+                    <a href="./privacidade.html">Política de Privacidade</a>
+                    <a href="./termos.html">Termos de Uso</a>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <main class="wrap">
+        <section class="hero">
+            <span class="badge">Plataforma Local de Atendimento &amp; Agendamento</span>
+            <h1>Atendimento Inteligente no WhatsApp integrado ao Google Agenda</h1>
+            <p class="lead">
+                O <strong>Dialoga.ai</strong> é uma plataforma local desenvolvida para clínicas, consultórios e empresas de serviços organizarem seu atendimento no WhatsApp, agendamentos multi-profissionais e integração direta com o Google Calendar.
+            </p>
+        </section>
+
+        <section class="grid">
+            <div class="card">
+                <h3>Consulta de Disponibilidade em Tempo Real</h3>
+                <p>Verifica automaticamente horários livres e ocupados no Google Calendar da empresa ou de cada profissional, evitando conflitos com compromissos de ERPs externos.</p>
+            </div>
+            <div class="card">
+                <h3>Agendamento, Remarcação e Cancelamento</h3>
+                <p>Cria, atualiza e remove eventos no Google Agenda automaticamente quando clientes confirmam, remarcam ou cancelam horários pelo WhatsApp ou painel local.</p>
+            </div>
+            <div class="card">
+                <h3>Privacidade Local (LGPD)</h3>
+                <p>Os dados cadastrais e tokens OAuth 2.0 são armazenados localmente no ambiente da empresa com criptografia AES-256-GCM, sob controle exclusivo do administrador.</p>
+            </div>
+        </section>
+
+        <section class="callout">
+            <h2>Compromisso com Transparência e Uso Limitado (Google API)</h2>
+            <p>
+                A integração do Dialoga.ai com o Google Calendar utiliza exclusivamente as permissões necessárias para ler disponibilidade e gerenciar agendamentos autorizados pelo usuário. Nenhum dado do Google Calendar é vendido, compartilhado com terceiros ou utilizado para publicidade ou treinamento de IA.
+            </p>
+        </section>
+    </main>
+
+    <footer>
+        <div class="wrap">
+            <div>© 2026 Dialoga.ai — Todos os direitos reservados.</div>
+            <div style="margin-top:8px;">
+                <a href="./privacidade.html">Política de Privacidade</a>
+                <a href="./termos.html">Termos de Uso</a>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
